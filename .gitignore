@@ -1,0 +1,21 @@
+# Python venv
+backend/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node modules
+frontend/node_modules/
+
+# Next.js build output
+frontend/.next/
+
+# Local environment variables
+frontend/.env.local
+
+# Local SQLite db + uploads (dev only)
+backend/local.db
+backend/uploads/
+backend/.env
+
